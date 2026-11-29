@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #FFFFFF;
+  --ink: #111111;
+  --surface: #F4F4F2;
+  --line: #D4D4D0;
+  --muted: #555555;
+  --accent: #1F4FFF;
+  --ok: #12805C;
+  --warn: #B25E09;
+  --bad: #C92A2A;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --font-sans: var(--font-plex-sans), "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
+}
+
+*,
+*::before,
+*::after {
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+}
+
+*:focus-visible {
+  outline: 3px solid #1F4FFF;
+  outline-offset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ai-ml-engineer",
+    "name": "AI / ML Engineer",
+    "summary": "Build, train, evaluate, and deploy machine learning and LLM-powered systems in production.",
+    "interests": ["ai", "ml", "python", "data", "deep-learning", "llm"],
+    "skills": [
+      {"skill_id": "python", "name": "Python Programming", "weight": 5, "est_hours": 18, "prereqs": [], "level_required": 3},
+      {"skill_id": "pandas-numpy", "name": "Pandas & NumPy", "weight": 4, "est_hours": 14, "prereqs": ["python"], "level_required": 2},
+      {"skill_id": "stats", "name": "Probability & Statistics", "weight": 4, "est_hours": 16, "prereqs": [], "level_required": 2},
+      {"skill_id": "ml-fundamentals", "name": "Machine Learning Fundamentals", "weight": 5, "est_hours": 24, "prereqs": ["python", "pandas-numpy", "stats"], "level_required": 3},
+      {"skill_id": "deep-learning", "name": "Deep Learning & PyTorch", "weight": 4, "est_hours": 24, "prereqs": ["ml-fundamentals"], "level_required": 2},
+      {"skill_id": "nlp-llm", "name": "NLP & LLM Engineering", "weight": 4, "est_hours": 20, "prereqs": ["deep-learning"], "level_required": 2},
+      {"skill_id": "mlops", "name": "MLOps & Model Deployment", "weight": 3, "est_hours": 16, "prereqs": ["python", "ml-fundamentals"], "level_required": 2}
+    ]
+  },
+  {
+    "id": "data-scientist",
+    "name": "Data Scientist",
+    "summary": "Extract insights from complex datasets using statistical modeling, experimentation, and predictive ML.",
+    "interests": ["data", "analytics", "ai", "ml", "python", "statistics"],
+    "skills": [
+      {"skill_id": "python", "name": "Python Programming", "weight": 5, "est_hours": 18, "prereqs": [], "level_required": 3},
+      {"skill_id": "sql", "name": "SQL & Relational Databases", "weight": 5, "est_hours": 14, "prereqs": [], "level_required": 3},
+      {"skill_id": "stats", "name": "Probability & Statistics", "weight": 5, "est_hours": 18, "prereqs": [], "level_required": 3},
+      {"skill_id": "pandas-numpy", "name": "Pandas & NumPy", "weight": 4, "est_hours": 14, "prereqs": ["python"], "level_required": 3},
+      {"skill_id": "data-viz", "name": "Data Visualization", "weight": 3, "est_hours": 10, "prereqs": ["pandas-numpy"], "level_required": 2},
+      {"skill_id": "ab-testing", "name": "Experimentation & A/B Testing", "weight": 4, "est_hours": 12, "prereqs": ["stats"], "level_required": 2},
+      {"skill_id": "ml-fundamentals", "name": "Machine Learning Fundamentals", "weight": 4, "est_hours": 22, "prereqs": ["pandas-numpy", "stats"], "level_required": 2}
+    ]
+  },
+  {
+    "id": "data-analyst",
+    "name": "Data Analyst",
+    "summary": "Transform raw operational data into clear dashboards, SQL metrics, and business recommendations.",
+    "interests": ["data", "analytics", "business", "visualization", "sql"],
+    "skills": [
+      {"skill_id": "sql", "name": "SQL & Relational Databases", "weight": 5, "est_hours": 16, "prereqs": [], "level_required": 3},
+      {"skill_id": "excel-bi", "name": "Spreadsheets & BI Dashboards", "weight": 5, "est_hours": 14, "prereqs": [], "level_required": 3},
+      {"skill_id": "stats", "name": "Probability & Statistics", "weight": 4, "est_hours": 14, "prereqs": [], "level_required": 2},
+      {"skill_id": "python", "name": "Python Programming", "weight": 3, "est_hours": 14, "prereqs": [], "level_required": 2},
+      {"skill_id": "pandas-numpy", "name": "Pandas & NumPy", "weight": 4, "est_hours": 12, "prereqs": ["python"], "level_required": 2},
+      {"skill_id": "data-viz", "name": "Data Visualization", "weight": 4, "est_hours": 12, "prereqs": ["pandas-numpy"], "level_required": 3},
+      {"skill_id": "ab-testing", "name": "Experimentation & A/B Testing", "weight": 3, "est_hours": 10, "prereqs": ["stats"], "level_required": 2}
+    ]
+  },
+  {
+    "id": "fullstack-dev",
+    "name": "Full-Stack Developer",
+    "summary": "Design and ship end-to-end web applications from responsive React UIs to scalable APIs and databases.",
+    "interests": ["web", "fullstack", "frontend", "backend", "product", "javascript"],
+    "skills": [
+      {"skill_id": "git", "name": "Git & Version Control", "weight": 4, "est_hours": 6, "prereqs": [], "level_required": 2},
+      {"skill_id": "html-css", "name": "HTML5 & Modern CSS", "weight": 3, "est_hours": 12, "prereqs": [], "level_required": 2},
+      {"skill_id": "javascript", "name": "JavaScript (ES6+)", "weight": 5, "est_hours": 18, "prereqs": ["html-css"], "level_required": 3},
+      {"skill_id": "typescript", "name": "TypeScript", "weight": 4, "est_hours": 12, "prereqs": ["javascript"], "level_required": 2},
+      {"skill_id": "react", "name": "React & Component Architecture", "weight": 5, "est_hours": 22, "prereqs": ["javascript", "typescript"], "level_required": 3},
+      {"skill_id": "rest-apis", "name": "REST APIs & Auth", "weight": 5, "est_hours": 16, "prereqs": ["javascript"], "level_required": 3},
+      {"skill_id": "postgresql", "name": "PostgreSQL & Schema Design", "weight": 4, "est_hours": 14, "prereqs": ["rest-apis"], "level_required": 2},
+      {"skill_id": "docker", "name": "Docker & Containers", "weight": 3, "est_hours": 10, "prereqs": ["git"], "level_required": 2}
+    ]
+  },
+  {
+    "id": "backend-dev",
+    "name": "Backend Developer",
+    "summary": "Architect reliable server-side APIs, data models, caching layers, and distributed services.",
+    "interests": ["backend", "systems", "python", "apis", "databases", "cloud"],
+    "skills": [
+      {"skill_id": "git", "name": "Git & Version Control", "weight": 4, "est_hours": 6, "prereqs": [], "level_required": 2},
+      {"skill_id": "python", "name": "Python Programming", "weight": 5, "est_hours": 18, "prereqs": [], "level_required": 3},
+      {"skill_id": "nodejs", "name": "Node.js & Express", "weight": 3, "est_hours": 14, "prereqs": [], "level_required": 2},
+      {"skill_id": "rest-apis", "name": "REST APIs & Auth", "weight": 5, "est_hours": 18, "prereqs": ["python"], "level_required": 3},
+      {"skill_id": "postgresql", "name": "PostgreSQL & Schema Design", "weight": 5, "est_hours": 18, "prereqs": ["rest-apis"], "level_required": 3},
+      {"skill_id": "docker", "name": "Docker & Containers", "weight": 4, "est_hours": 12, "prereqs": ["git"], "level_required": 2},
+      {"skill_id": "system-design", "name": "System Design & Caching", "weight": 4, "est_hours": 20, "prereqs": ["rest-apis", "postgresql"], "level_required": 2}
+    ]
+  },
+  {
+    "id": "frontend-dev",
+    "name": "Frontend Developer",
+    "summary": "Craft fast, accessible, and interactive user interfaces with modern TypeScript and React.",
+    "interests": ["frontend", "web", "ui", "design", "javascript", "react"],
+    "skills": [
+      {"skill_id": "git", "name": "Git & Version Control", "weight": 3, "est_hours": 6, "prereqs": [], "level_required": 2},
+      {"skill_id": "html-css", "name": "HTML5 & Modern CSS", "weight": 5, "est_hours": 16, "prereqs": [], "level_required": 3},
+      {"skill_id": "javascript", "name": "JavaScript (ES6+)", "weight": 5, "est_hours": 20, "prereqs": ["html-css"], "level_required": 3},
+      {"skill_id": "typescript", "name": "TypeScript", "weight": 4, "est_hours": 14, "prereqs": ["javascript"], "level_required": 3},
+      {"skill_id": "react", "name": "React & Component Architecture", "weight": 5, "est_hours": 24, "prereqs": ["javascript", "typescript"], "level_required": 3},
+      {"skill_id": "accessibility", "name": "Web Accessibility & Performance", "weight": 4, "est_hours": 12, "prereqs": ["html-css", "react"], "level_required": 2},
+      {"skill_id": "rest-apis", "name": "REST APIs & Auth", "weight": 3, "est_hours": 10, "prereqs": ["javascript"], "level_required": 2}
+    ]
+  },
+  {
+    "id": "devops-cloud",
+    "name": "DevOps / Cloud Engineer",
+    "summary": "Automate infrastructure, CI/CD pipelines, container orchestration, and resilient cloud environments.",
+    "interests": ["devops", "cloud", "infrastructure", "automation", "linux", "systems"],
+    "skills": [
+      {"skill_id": "linux", "name": "Linux & Shell Scripting", "weight": 5, "est_hours": 16, "prereqs": [], "level_required": 3},
+      {"skill_id": "git", "name": "Git & Version Control", "weight": 4, "est_hours": 6, "prereqs": [], "level_required": 2},
+      {"skill_id": "networking", "name": "Networking & DNS/HTTP", "weight": 4, "est_hours": 14, "prereqs": ["linux"], "level_required": 2},
+      {"skill_id": "docker", "name": "Docker & Containers", "weight": 5, "est_hours": 16, "prereqs": ["linux"], "level_required": 3},
+      {"skill_id": "ci-cd", "name": "CI/CD Pipelines", "weight": 4, "est_hours": 14, "prereqs": ["git", "docker"], "level_required": 3},
+      {"skill_id": "aws-cloud", "name": "AWS Cloud & IAM", "weight": 5, "est_hours": 20, "prereqs": ["networking"], "level_required": 3},
+      {"skill_id": "kubernetes", "name": "Kubernetes & Orchestration", "weight": 4, "est_hours": 20, "prereqs": ["docker", "networking"], "level_required": 2},
+      {"skill_id": "terraform", "name": "Terraform & IaC", "weight": 4, "est_hours": 16, "prereqs": ["aws-cloud"], "level_required": 2}
+    ]
+  },
+  {
+    "id": "cybersecurity-analyst",
+    "name": "Cybersecurity Analyst",
+    "summary": "Protect systems and applications through network defense, vulnerability analysis, and incident response.",
+    "interests": ["security", "cybersecurity", "networking", "linux", "systems"],
+    "skills": [
+      {"skill_id": "linux", "name": "Linux & Shell Scripting", "weight": 5, "est_hours": 16, "prereqs": [], "level_required": 3},
+      {"skill_id": "networking", "name": "Networking & DNS/HTTP", "weight": 5, "est_hours": 18, "prereqs": ["linux"], "level_required": 3},
+      {"skill_id": "python", "name": "Python Programming", "weight": 3, "est_hours": 14, "prereqs": [], "level_required": 2},
+      {"skill_id": "security-fundamentals", "name": "AppSec & OWASP Top 10", "weight": 5, "est_hours": 20, "prereqs": ["networking"], "level_required": 3},
+      {"skill_id": "aws-cloud", "name": "AWS Cloud & IAM", "weight": 4, "est_hours": 14, "prereqs": ["networking"], "level_required": 2},
+      {"skill_id": "threat-modeling", "name": "Threat Modeling & Incident Response", "weight": 5, "est_hours": 18, "prereqs": ["security-fundamentals"], "level_required": 3}
+    ]
+  }
+]

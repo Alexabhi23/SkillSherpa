@@ -1,0 +1,299 @@
+"""Pydantic v2 schemas for every API request / response."""
+
+from __future__ import annotations
+
+from datetime import datetime
+
+from pydantic import BaseModel, Field
+
+# ── Auth ─────────────────────────────────────────────────────────────────
+
+class SignupRequest(BaseModel):
+    email: str
+    password: str = Field(min_length=6)
+
+class LoginRequest(BaseModel):
+    email: str
+    password: str
+
+class UserResponse(BaseModel):
+    id: str
+    email: str
+    created_at: datetime
+
+class AuthResponse(BaseModel):
+    user: UserResponse
+    message: str = "ok"
+
+
+# ── Profile ──────────────────────────────────────────────────────────────
+
+class ProfileUpdate(BaseModel):
+    education: str | None = None
+    branch: str | None = None
+    year: int | None = None
+    interests: list[str] | None = None
+    goal_role: str | None = None
+    hours_per_week: int | None = None
+    target_weeks: int | None = None
+    onboarding_step: int | None = None
+
+class ProfileResponse(BaseModel):
+    user_id: str
+    education: str | None = None
+    branch: str | None = None
+    year: int | None = None
+    interests: list[str] = []
+    goal_role: str | None = None
+    hours_per_week: int = 10
+    target_weeks: int = 12
+    onboarding_step: int = 0
+
+
+# ── Skills ───────────────────────────────────────────────────────────────
+
+class SkillClaim(BaseModel):
+    skill_id: str
+    level: int = Field(ge=0, le=3)
+
+class SkillResponse(BaseModel):
+    skill_id: str
+    level: int
+    confidence: str
+    updated_at: datetime
+
+class SkillListResponse(BaseModel):
+    skills: list[SkillResponse]
+
+
+# ── Careers ──────────────────────────────────────────────────────────────
+
+class RoleSkillInfo(BaseModel):
+    skill_id: str
+    name: str
+    weight: int
+    level_required: int
+    user_level: int = 0
+
+class RoleInfo(BaseModel):
+    id: str
+    name: str
+    summary: str
+    match_pct: float
+    why_this_fits: str = ""
+    first_step: str = ""
+    skills: list[RoleSkillInfo] = []
+
+class CareerListResponse(BaseModel):
+    roles: list[RoleInfo]
+
+class RoleChoiceRequest(BaseModel):
+    role_id: str
+
+class RoleChoiceResponse(BaseModel):
+    role_id: str
+    match_pct: float
+    is_active: bool = True
+
+
+# ── Assessment ───────────────────────────────────────────────────────────
+
+class QuizQuestion(BaseModel):
+    id: int
+    question: str
+    options: list[str]
+    correct: int  # 0-based index
+    explanation: str = ""
+
+class QuizRequest(BaseModel):
+    skill_ids: list[str] = Field(max_length=4)
+
+class QuizResponse(BaseModel):
+    skill_id: str
+    questions: list[QuizQuestion]
+
+class QuizSubmitRequest(BaseModel):
+    skill_id: str
+    answers: list[int]  # user-selected 0-based indices
+
+class QuizResult(BaseModel):
+    skill_id: str
+    score_pct: float
+    old_confidence: str = "none"
+    new_confidence: str = "quizzed"
+    new_level: int
+    confidence: str
+    explanations: list[dict] = []
+
+
+# ── Gap ──────────────────────────────────────────────────────────────────
+
+class GapItem(BaseModel):
+    skill_id: str
+    name: str
+    weight: int
+    level_required: int
+    user_level: int
+    gap: int
+    est_hours: float
+
+class GapAnalysis(BaseModel):
+    gaps: list[GapItem]
+    total_gap_hours: float
+    budget_hours: float
+    feasible: bool
+    narrative: str = ""
+
+class TrimRequest(BaseModel):
+    skill_ids: list[str]
+
+class AddHoursRequest(BaseModel):
+    hours_per_week: int = Field(ge=1, le=60)
+
+
+# ── Roadmap ──────────────────────────────────────────────────────────────
+
+class TaskInfo(BaseModel):
+    id: str
+    title: str
+    minutes: int
+    acceptance: list[str] = []
+    resource_id: str | None = None
+    resource_title: str | None = None
+    resource_url: str | None = None
+    status: str = "todo"
+    done_at: datetime | None = None
+
+class WeekInfo(BaseModel):
+    id: str
+    week_no: int
+    focus: str
+    milestone: str
+    hours_budget: float
+    tasks: list[TaskInfo] = []
+
+class RoadmapResponse(BaseModel):
+    id: str
+    role_id: str
+    version: int
+    status: str
+    created_at: datetime
+    weeks: list[WeekInfo] = []
+
+
+# ── Dashboard ────────────────────────────────────────────────────────────
+
+class TaskToggleRequest(BaseModel):
+    task_id: str
+    status: str  # "todo" | "done"
+
+class DashboardResponse(BaseModel):
+    readiness: float
+    streak: int
+    week_completion: float
+    current_week: int
+    milestones: list[str] = []
+    trend: list[dict] = []
+
+class ReadinessResponse(BaseModel):
+    readiness: float
+    taken_at: datetime
+
+
+# ── Projects ─────────────────────────────────────────────────────────────
+
+class ProjectInfo(BaseModel):
+    id: str
+    role_id: str
+    name: str
+    level: str
+    description: str
+    acceptance_checklist: list[str] = []
+    skills_used: list[str] = []
+    status: str = "not_started"
+    repo_url: str | None = None
+
+class ProjectListResponse(BaseModel):
+    projects: list[ProjectInfo]
+
+class ProjectUpdateRequest(BaseModel):
+    status: str | None = None
+    repo_url: str | None = None
+
+
+# ── Interview ────────────────────────────────────────────────────────────
+
+class InterviewQuestion(BaseModel):
+    skill_id: str
+    question: str
+
+class InterviewSet(BaseModel):
+    questions: list[InterviewQuestion]
+
+class AnswerSubmit(BaseModel):
+    question: str
+    answer: str
+    skill_id: str
+
+class AnswerFeedback(BaseModel):
+    score: int = Field(ge=0, le=5)
+    strengths: str
+    improve: str
+    model_outline: str
+
+
+# ── Insights ─────────────────────────────────────────────────────────────
+
+class FunnelStep(BaseModel):
+    step: str
+    count: int
+
+class InsightsResponse(BaseModel):
+    d1_return_rate: float
+    d7_return_rate: float
+    weekly_task_completion: float
+    plan_adherence: float
+    replan_acceptance: float
+    funnel: list[FunnelStep]
+
+
+# ── Events ───────────────────────────────────────────────────────────────
+
+class EventCreate(BaseModel):
+    name: str
+    props: dict = {}
+
+
+# ── LLM Output Schemas ──────────────────────────────────────────────────
+
+class CareerExplanation(BaseModel):
+    why_this_fits: str
+    first_step: str
+
+class GapNarrative(BaseModel):
+    narrative: str
+
+class WeekContent(BaseModel):
+    focus: str
+    milestone: str
+    tasks: list[dict]  # [{title, minutes, acceptance}]
+
+class ReplanNote(BaseModel):
+    summary: str
+    changes: list[str]
+
+class InterviewSetSchema(BaseModel):
+    questions: list[dict]  # [{skill_id, question}]
+
+class AnswerFeedbackSchema(BaseModel):
+    score: int = Field(ge=0, le=5)
+    strengths: str
+    improve: str
+    model_outline: str
+
+
+# ── Health ───────────────────────────────────────────────────────────────
+
+class HealthResponse(BaseModel):
+    status: str = "ok"
+    version: str = "1.0.0"

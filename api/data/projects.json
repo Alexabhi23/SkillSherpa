@@ -1,0 +1,146 @@
+[
+  {
+    "id": "proj-aiml-1", "role_id": "ai-ml-engineer", "name": "Tabular Churn Classifier", "level": "beginner",
+    "description": "Build an end-to-end scikit-learn pipeline predicting customer churn with cross-validation and feature importance.",
+    "acceptance_checklist": ["Clean missing values with ColumnTransformer", "Compare Logistic Regression vs Gradient Boosting using ROC-AUC", "Export evaluation metrics and confusion matrix"],
+    "skills_used": ["python", "pandas-numpy", "ml-fundamentals"]
+  },
+  {
+    "id": "proj-aiml-2", "role_id": "ai-ml-engineer", "name": "PyTorch Image & Text Classifier", "level": "intermediate",
+    "description": "Train and evaluate a neural classifier in PyTorch with reproducible seeds, learning rate scheduling, and error analysis.",
+    "acceptance_checklist": ["Implement custom Dataset and DataLoader", "Log train/validation loss per epoch with early stopping", "Write inference script returning top-k probabilities"],
+    "skills_used": ["python", "ml-fundamentals", "deep-learning"]
+  },
+  {
+    "id": "proj-aiml-3", "role_id": "ai-ml-engineer", "name": "Production RAG & Evaluation Service", "level": "advanced",
+    "description": "Ship a containerized FastAPI retrieval-augmented generation microservice with automated groundedness evaluation.",
+    "acceptance_checklist": ["Index domain docs with chunking and vector similarity search", "Expose typed FastAPI endpoint with strict JSON output validation", "Package with Dockerfile and run automated eval test suite"],
+    "skills_used": ["python", "nlp-llm", "mlops"]
+  },
+  {
+    "id": "proj-ds-1", "role_id": "data-scientist", "name": "Exploratory Cohort Analysis", "level": "beginner",
+    "description": "Analyze retention cohorts across user segments using SQL window functions and Python visualizations.",
+    "acceptance_checklist": ["Write SQL cohort retention query", "Produce annotated heatmap in Matplotlib/Seaborn", "Summarize 3 actionable findings"],
+    "skills_used": ["sql", "pandas-numpy", "data-viz"]
+  },
+  {
+    "id": "proj-ds-2", "role_id": "data-scientist", "name": "A/B Experimentation Engine", "level": "intermediate",
+    "description": "Design and simulate an online A/B test with power analysis, SRM checks, and confidence intervals.",
+    "acceptance_checklist": ["Compute sample size for 80% power", "Run sample ratio mismatch chi-square check", "Report uplift with p-value and 95% CI"],
+    "skills_used": ["stats", "ab-testing", "python"]
+  },
+  {
+    "id": "proj-ds-3", "role_id": "data-scientist", "name": "Demand Forecasting & Uplift Model", "level": "advanced",
+    "description": "Forecast weekly demand across product categories using time-based splits and gradient boosted trees.",
+    "acceptance_checklist": ["Prevent data leakage with rolling time-series splits", "Benchmark against naive seasonal baseline", "Quantify business impact in markdown report"],
+    "skills_used": ["python", "stats", "ml-fundamentals"]
+  },
+  {
+    "id": "proj-da-1", "role_id": "data-analyst", "name": "Sales KPI SQL & Spreadsheet Workbook", "level": "beginner",
+    "description": "Audit a multi-table sales dataset with SQL joins and build a pivot-driven executive summary.",
+    "acceptance_checklist": ["Join orders, customers, and products cleanly", "Build dynamic summary tables for revenue and margin", "Flag data quality anomalies"],
+    "skills_used": ["sql", "excel-bi"]
+  },
+  {
+    "id": "proj-da-2", "role_id": "data-analyst", "name": "Interactive Funnel & Retention Dashboard", "level": "intermediate",
+    "description": "Create a clean multi-chart Python notebook and dashboard diagnosing drop-off across signup stages.",
+    "acceptance_checklist": ["Compute stage-by-stage conversion rates", "Segment funnel by acquisition channel", "Include clear chart titles and annotations"],
+    "skills_used": ["python", "pandas-numpy", "data-viz"]
+  },
+  {
+    "id": "proj-da-3", "role_id": "data-analyst", "name": "Pricing Experiment & Impact Report", "level": "advanced",
+    "description": "Evaluate a pricing tier test end-to-end with statistical significance checks and stakeholder recommendations.",
+    "acceptance_checklist": ["Verify baseline balance across control and treatment", "Test conversion and ARPU significance", "Deliver 1-page executive decision memo"],
+    "skills_used": ["sql", "stats", "ab-testing"]
+  },
+  {
+    "id": "proj-fs-1", "role_id": "fullstack-dev", "name": "Responsive Task Tracker UI", "level": "beginner",
+    "description": "Build an accessible responsive web app with keyboard shortcuts, filtering, and local persistence.",
+    "acceptance_checklist": ["Semantic HTML landmarks and responsive grid", "Interactive state management in TypeScript", "Keyboard-navigable controls"],
+    "skills_used": ["html-css", "javascript", "typescript"]
+  },
+  {
+    "id": "proj-fs-2", "role_id": "fullstack-dev", "name": "Authenticated Notes & Bookmark API + UI", "level": "intermediate",
+    "description": "Connect a React TypeScript frontend to a REST API backed by PostgreSQL with JWT cookie auth.",
+    "acceptance_checklist": ["Implement signup/login with hashed passwords", "CRUD endpoints with input validation and PostgreSQL persistence", "React views with loading and error states"],
+    "skills_used": ["react", "rest-apis", "postgresql"]
+  },
+  {
+    "id": "proj-fs-3", "role_id": "fullstack-dev", "name": "Containerized Multi-User Collaboration App", "level": "advanced",
+    "description": "Deploy a full-stack workspace app using Docker Compose with automated API tests and role-based permissions.",
+    "acceptance_checklist": ["Docker Compose orchestrating web, API, and Postgres", "Automated integration tests for auth and permissions", "Clean README with one-command setup"],
+    "skills_used": ["react", "rest-apis", "docker"]
+  },
+  {
+    "id": "proj-be-1", "role_id": "backend-dev", "name": "Typed CLI & Data Sync Service", "level": "beginner",
+    "description": "Build a modular Python package with strict type hints, retries, and unit tests using pytest.",
+    "acceptance_checklist": ["Clean module structure with git history", "Structured error handling and logging", "90%+ unit test pass rate with pytest"],
+    "skills_used": ["git", "python"]
+  },
+  {
+    "id": "proj-be-2", "role_id": "backend-dev", "name": "Inventory & Order REST API", "level": "intermediate",
+    "description": "Design a transactional PostgreSQL-backed REST API with pagination, JWT auth, and OpenAPI docs.",
+    "acceptance_checklist": ["Normalized schema with foreign keys and indexes", "Atomic stock reservation transactions", "Role-based auth middleware"],
+    "skills_used": ["python", "rest-apis", "postgresql"]
+  },
+  {
+    "id": "proj-be-3", "role_id": "backend-dev", "name": "Rate-Limited Distributed Cache Gateway", "level": "advanced",
+    "description": "Build a containerized high-throughput API gateway featuring Redis caching, token-bucket rate limiting, and health probes.",
+    "acceptance_checklist": ["Sliding-window rate limiter returning 429 headers", "Cache-aside pattern with TTL invalidation", "Dockerized setup with load-test benchmark"],
+    "skills_used": ["rest-apis", "docker", "system-design"]
+  },
+  {
+    "id": "proj-fe-1", "role_id": "frontend-dev", "name": "Design System & Accessible Landing Page", "level": "beginner",
+    "description": "Implement a responsive multi-section layout using CSS Grid, custom properties, and WCAG AA contrast.",
+    "acceptance_checklist": ["Fluid layout across mobile, tablet, and desktop", "Zero horizontal overflow and clear focus rings", "Semantic headings and landmarks"],
+    "skills_used": ["html-css", "accessibility"]
+  },
+  {
+    "id": "proj-fe-2", "role_id": "frontend-dev", "name": "Type-Safe Data Explorer in React", "level": "intermediate",
+    "description": "Create a filterable, sortable dashboard consuming a live REST API with optimistic UI updates.",
+    "acceptance_checklist": ["Strict TypeScript interfaces for API responses", "Debounced search and URL-synced filters", "Graceful empty and error states"],
+    "skills_used": ["javascript", "typescript", "react"]
+  },
+  {
+    "id": "proj-fe-3", "role_id": "frontend-dev", "name": "Accessible Rich Component Library", "level": "advanced",
+    "description": "Build reusable React dialog, combobox, and tabs components with full ARIA support and performance profiling.",
+    "acceptance_checklist": ["Full keyboard navigation (Arrow keys, Escape, Tab trap)", "Passes axe accessibility checks", "Memoized rendering with zero layout thrashing"],
+    "skills_used": ["typescript", "react", "accessibility"]
+  },
+  {
+    "id": "proj-dev-1", "role_id": "devops-cloud", "name": "Linux Server Hardening & Backup Script", "level": "beginner",
+    "description": "Write idempotent Bash automation to configure SSH, firewall rules, and scheduled rotated backups.",
+    "acceptance_checklist": ["Shell script passes shellcheck cleanly", "Automated log rotation and exit-code checks", "Documented runbook in Git"],
+    "skills_used": ["linux", "git", "networking"]
+  },
+  {
+    "id": "proj-dev-2", "role_id": "devops-cloud", "name": "CI/CD Container Delivery Pipeline", "level": "intermediate",
+    "description": "Build a multi-stage Dockerfile and GitHub Actions workflow that lints, tests, and publishes container images.",
+    "acceptance_checklist": ["Non-root multi-stage Dockerfile under 150MB", "GitHub Actions CI running tests on PRs", "Automated image tag and vulnerability scan"],
+    "skills_used": ["docker", "ci-cd", "git"]
+  },
+  {
+    "id": "proj-dev-3", "role_id": "devops-cloud", "name": "Terraform + Kubernetes Cloud Stack", "level": "advanced",
+    "description": "Provision cloud networking and IAM via Terraform and deploy a rolling-update workload on Kubernetes.",
+    "acceptance_checklist": ["Modular Terraform plan with remote state", "Least-privilege AWS IAM roles", "Kubernetes Deployment with readiness/liveness probes"],
+    "skills_used": ["aws-cloud", "terraform", "kubernetes"]
+  },
+  {
+    "id": "proj-sec-1", "role_id": "cybersecurity-analyst", "name": "Log Parser & Suspicious Traffic Detector", "level": "beginner",
+    "description": "Inspect Linux auth and HTTP logs using shell tools and Python to flag brute-force and scanning patterns.",
+    "acceptance_checklist": ["Parse syslog and nginx logs into structured JSON", "Detect anomalous IP request spikes", "Generate concise incident summary report"],
+    "skills_used": ["linux", "networking", "python"]
+  },
+  {
+    "id": "proj-sec-2", "role_id": "cybersecurity-analyst", "name": "OWASP Top 10 Audit & Remediation Lab", "level": "intermediate",
+    "description": "Audit a sample web service for injection, broken access control, and CSRF flaws, and ship verified patches.",
+    "acceptance_checklist": ["Reproduce at least 3 OWASP Top 10 vulnerabilities", "Document severity and remediation steps", "Verify fixes with automated regression tests"],
+    "skills_used": ["networking", "security-fundamentals"]
+  },
+  {
+    "id": "proj-sec-3", "role_id": "cybersecurity-analyst", "name": "Cloud Threat Model & Incident Playbook", "level": "advanced",
+    "description": "Create a STRIDE threat model for an AWS web architecture and write an actionable NIST-aligned incident playbook.",
+    "acceptance_checklist": ["Complete STRIDE matrix across data flows", "Audit AWS IAM policies for least privilege", "Write containment, eradication, and recovery runbook"],
+    "skills_used": ["aws-cloud", "security-fundamentals", "threat-modeling"]
+  }
+]
