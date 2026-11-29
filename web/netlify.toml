@@ -1,0 +1,5 @@
+[build]
+  command = "next build"
+  # Next.js output directory (relative to the base directory "web/").
+  # Must not be the base directory itself, or the Next.js adapter fails the build.
+  publish = ".next"
